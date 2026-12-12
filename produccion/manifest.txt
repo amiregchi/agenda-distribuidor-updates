@@ -1,0 +1,8 @@
+AgendaDistribuidor-Windows-x64
+PRODUCCION
+2.4
+37728256
+5b6ebab5efd81928177dbf04aeefc635d7e636bd91a15056d1a59265367151c2
+instalador-exe
+Recomendada
+QWdlbmRhRGlzdHJpYnVpZG9yIDIuNCBwYXJhIFdpbmRvd3MgeDY0LiBDYW5hbCBkZSBwcm9kdWNjacOzbi4=
